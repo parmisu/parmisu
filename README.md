@@ -2,7 +2,7 @@
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=parmisu"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/neofetch?username=parmisu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191598200%3Fu%3D1ae8e66ff79ceb49db6b9ae06fb3e908d0ab8907%26v%3D4&role=Backend+or+systems+engineer&mode=light" />
-  <img src="https://www.gitskins.com/api/section/neofetch?username=parmisu&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Fparmisu.png&role=Backend+or+systems+engineer&mode=dark" width="100%" alt="Parmis: neofetch-style profile card" />
+  <img src="https://www.gitskins.com/api/section/neofetch?username=parmisu&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Fparmisu.png&role=AI+%26+LLM+Developer&mode=dark" width="100%" alt="Parmis: neofetch-style profile card" />
 </picture></a>
 
 </div>
