@@ -24,6 +24,6 @@
   <img src="https://www.gitskins.com/api/section/term-log?username=parmisu&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<p align="center"><code>~/links</code> &nbsp; <a href="https://github.com/parmisu">GitHub</a></p>
+<p align="center"><code>~/contact</code> &nbsp; <a href="mailto:parmishajian@gmail.com">parmishajian@gmail.com</a></p>
 
 <p align="center"><sub>Parmis · Neofetch card generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=parmisu">GitSkins</a></sub></p>
